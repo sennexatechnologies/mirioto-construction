@@ -1,0 +1,14 @@
+{
+  "title": "Mirioto Construction | Construction & Infrastructure in Nairobi",
+  "description": "Private website concept for Mirioto Construction, Supply and Dealer Limited, covering building, civil works, excavation, machinery hire and materials supply in Nairobi.",
+  "language": "en-KE",
+  "icons": { "icon": "./mirioto.svg" },
+  "openGraph": { "image": "./images/hero.webp" },
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
